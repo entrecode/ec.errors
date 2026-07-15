@@ -289,6 +289,11 @@
     "messageDE": "Account nicht gefunden (unbekannte E-Mail-Adresse)",
     "status": 404
   },
+  "405": {
+    "message": "No password set",
+    "messageDE": "Kein Passwort vergeben",
+    "status": 401
+  },
   "410": {
     "message": "Insufficient rights to access the requested resource",
     "messageDE": "Keine Berechtigung die angeforderte Resource zu laden",
