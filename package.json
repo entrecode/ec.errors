@@ -1,11 +1,11 @@
 {
   "name": "ec.errors",
-  "version": "0.2.15",
+  "version": "0.2.16",
   "description": "Module for error codes used by all entrecode products. By entrecode.",
   "main": "index.js",
   "types": "./index.d.ts",
   "scripts": {
-    "coverage": "istanbul cover ./node_modules/mocha/bin/_mocha -- --exit -R dot --recursive && open ./coverage/lcov-report/index.html",
+    "coverage": "c8 --reporter=html --reporter=text mocha -R dot --recursive --exit && open ./coverage/index.html",
     "predocs": "node generate-markdown.js",
     "docs": "documentation build index.js -c documentation.yml -f html -o docs",
     "test": "mocha -R spec --exit"
@@ -20,12 +20,11 @@
     "url": "https://github.com/entrecode/ec.errors/issues"
   },
   "homepage": "https://github.com/entrecode/ec.errors#readme",
-  "dependencies": {},
   "devDependencies": {
-    "chai": "^6.2.1",
+    "c8": "^12.0.0",
+    "chai": "^4.5.0",
     "documentation": "^14.0.3",
-    "istanbul": "^0.4.5",
-    "json-schema-remote": "^1.6.2",
-    "mocha": "^11.7.5"
+    "json-schema-remote": "^1.7.0",
+    "mocha": "^12.0.3"
   }
 }
