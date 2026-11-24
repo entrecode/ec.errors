@@ -60,6 +60,7 @@
 | 402 | Outdated Access Token | Access Token abgelaufen | 401 |
 | 403 | Invalid Password | Falsches Passwort | 401 |
 | 404 | Account not found (unknown email address) | Account nicht gefunden (unbekannte E-Mail-Adresse) | 404 |
+| 405 | No password set | Kein Passwort vergeben | 401 |
 | 410 | Insufficient rights to access the requested resource | Keine Berechtigung die angeforderte Resource zu laden | 401 |
 | 411 | Insufficient rights to access the requested resource with this method | Keine Berechtigung die angeforderte Resource mit dieser Methode zu laden | 405 |
 | 444 | Denied because of stupidity | http://www.nichtlustig.de/toondb/040816.html | 403 |
